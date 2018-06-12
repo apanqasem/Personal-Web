@@ -1,0 +1,344 @@
+/* global */
+html{height: 100%;}
+
+body
+{ font-family: optima, arial, sans-serif;
+  padding: 0px;
+  margin: 0px;
+  font-size: .80em;
+  color: black;
+}
+
+p { margin: 0px;
+  padding: 0px 0px 16px 0px;
+  line-height: 1.7em;
+}
+
+h1 { 
+    font-family: optima, arial, sans-serif;
+    font-size: 108%;
+    letter-spacing: .1em;
+}
+
+h2 { 
+    margin: 0px;
+    padding: 0px 0px 4px 0px;
+    font-size: 100%;
+}
+
+#column3 h2 { 
+    margin: 0px;
+    padding: 6px 0px 2px 0px;
+    font-size: 100%;
+}
+
+img{border: 0px;}
+
+
+/* image positioning - left, right and center */
+.left
+{ float: left; 
+  padding: 0px 8px 0px 0px;
+}
+
+.right
+{ float: right; 
+  padding: 0px 0px 0px 8px;
+}
+
+.center
+{ display: block;
+  text-align: center;
+  margin: 0 auto;
+}
+
+/* block quote */
+blockquote
+{ margin: 20px 0px 20px 0px; 
+  padding: 10px 20px 0px 20px;
+  border-left: 8px solid;
+}
+
+/* unordered list */
+ul
+{ margin: 2px 0px 0px 16px;
+  padding: 0px;
+}
+
+ul li
+{ list-style-type: circle;
+  line-height: 16px; 
+  margin: 0px 0px 2px 10px; 
+  padding: 0px;
+}
+
+/* ordered list */
+ol
+{ margin: 8px 0px 0px 24px;
+  padding: 0px;
+}
+
+ol li
+{ margin: 0px 0px 11px 0px; 
+  padding: 0px;
+}
+
+/* margin lefts / margin rights - to centre content */
+#main, #links, #footer, #separator, #header, #menu, #content, #mymenu, #column3
+{ margin-left: auto; 
+  margin-right: auto; 
+}
+
+/* main container */
+#main{width: 780px;
+      border-top: 7px solid;
+      border-bottom: 7px solid}
+
+/* links above the header*/
+#links
+{ width: 726px;
+  height: 20px;
+  font-size: 88%;
+  text-transform: uppercase;
+  padding: 8px 21px 0px 19px;
+}
+
+#links{text-align: right;}
+
+#links a, {text-decoration: none;}
+
+#links a:hover, #footer a:hover{text-decoration: underline;}
+
+/* header */
+
+#mugshot
+{
+  width: 115px;
+  height:110px;
+  float: right;
+  border: 0px;
+  padding: 12px 18px 4px 8px;
+}
+
+#footer {
+  width: 766px;
+  height: 46px;
+  border-top: 0px solid;
+  border-bottom: 0px solid;
+  background: white;
+  text-align: center; 
+  font-size: 90%;
+
+}
+
+#separator {
+  width: 766px;
+  height: 12px;
+  border-top: 0px solid;
+  border-bottom: 0px solid;
+  background: white;
+}
+
+#header
+{ width: 766px;
+  height: 126px;
+  border-top: 0px solid;
+  border-bottom: 0px solid;
+}
+
+#header h1, #header h2, #header h4 { 
+  margin: 0px;
+  letter-spacing: .3em;
+}
+
+#header h1 { 
+  padding: 28px 135px 0px 0px;
+  font-size: 160%;
+  text-align: right;
+}
+#header h2 { 
+  font-family: optima, arial, sans-serif;
+  padding: 0px 142px 0px 0px;
+  font-size: 100%;
+  text-align: right;
+}
+#header h4
+{ font-family: verdana, arial, sans-serif;
+  padding: 2px 142px 0px 0px;
+  font-size: 80%;
+  text-align: right;
+}
+
+/* navigation menu */
+
+#mymenu {
+  height: 30px;
+  width: 730px;
+  padding: 0px 0px 0px 0px;
+}
+
+#mymenu td a 
+{ display: block; 
+  color: white;
+  float: center; 
+  height: 19px;
+  width: 125px;
+  background: maroon;
+  text-decoration: none; 
+  padding: 5px 8px 0px 8px;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 92%;
+} 
+
+/* main content */
+#content { 
+    width: 766px;
+    overflow: hidden;
+} 
+
+/* column 1 - contains sidebar items */
+#column1 { 
+    width: 198px;
+    margin: 22px 0px 0px 0px;
+    float: right;
+    padding: 0px 19px 15px 19px;
+    font-size: 90%;
+}
+
+.sidebaritem { 
+    text-align: left;
+    width: 168px;
+    float: left;
+    margin: 0px 0px 20px 0px;
+    border: 1px solid;
+    padding: 8px 8px 8px 19px;
+}
+
+.sidebaritem h1 { 
+    margin: 0px; 
+    font-weight: normal;
+    padding: 8px 0px 8px 0px;
+    text-transform: uppercase;
+}
+
+.sidebaritem h2 { 
+    margin: 0px; 
+    font-weight: bold;
+    padding: 0px 0px 2px 0px;
+}
+
+.sidebaritem p { 
+    line-height: 12px; 
+    padding: 0px 0px 8px 0px;
+}
+
+.sidebaritem a, .sidebaritem a:hover { 
+    padding: 0px 0px 0px 0px;
+    text-decoration: none;
+}
+
+.sbilinks{padding: 0px}
+
+.sbilinks ul{margin: 0px auto;} 
+
+.sbilinks li { 
+    margin: 0px; 
+    float: left; 
+    list-style: none; 
+} 
+
+.sbilinks li a , .sbilinks li a:hover { 
+    float: left; 
+    height: 16px;
+    text-decoration: none; 
+    padding: 5px 0px 4px 19px;
+    width: 149px;
+} 
+
+/* column 2 - page content */
+#column2 { 
+    text-align: justify;
+    width: 508px;
+    float: left;
+    padding: 2px 3px 15px 19px;
+}
+
+#column3 { 
+    text-align: justify;
+    width: 680px;
+    float: center;
+    padding: 2px 3px 15px 19px;
+}
+
+#column2 h1, #column3 h1 { 
+    font-family: optima, arial, sans-serif;
+    padding: 16px 0px 5px 0px; 
+    margin: 0px 0px 12px 0px; 
+    border-bottom: 1px solid;   
+    font-size: 150%;
+    text-transform: uppercase;
+    font-weight: normal;
+}
+
+#column2 h3 {
+    font-family: optima, arial, sans-serif;
+    font-weight: bold;    
+    padding: 0px 0px 0px 0px; 
+    margin: 0px 0px 0px 0px; 
+}
+
+#column2 p { 
+    margin: 0px;
+    padding: 0px 0px 12px 0px;
+    line-height: 1.2em;
+}
+
+#column2 a, #column2 a:hover, #column3 a, #column3 a:hover { 
+    padding: 0px 0px 1px 0px;
+    text-decoration: none;
+    border-bottom: 1px solid;
+}
+
+#column2 table, #column3 table {
+    margin-left: auto; 
+    margin-right: auto; 
+    border-collapse: collapse;
+    width:660px;
+    margin-bottom: 20px
+} 
+
+#column2 td, #column2 th, #column3 td, #column3 th {
+  padding: 0px 12px 4px 8px;
+}
+
+#minorCell {
+    vertical-align:top; 
+    padding-bottom:15px;
+    width:110px
+}
+
+.headerrow td {
+    border-bottom: 0px solid red;
+}
+
+.leftrow {
+    border-right: 0px solid red;
+}
+
+#column2 td, #column3 td { 
+  font-size: 92%;
+} 
+
+#column2 a:hover{border-bottom: 1px solid;}
+
+/* additional colour scheme selections */
+#colour{margin: 0px 0px 20px 0px;}
+#colour a, #colour a:hover{border: 0px;}
+
+.blue { 
+    background: #FFFFFF url(blue.png) no-repeat left center;
+    color: #109CEF;
+    padding: 0px 40px 0px 20px;
+}
+

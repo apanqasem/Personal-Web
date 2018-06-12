@@ -1,0 +1,105 @@
+body { 
+  background: #FFF repeat;
+  color: #57696F;
+}
+
+blockquote{border-color: #1798E9;}
+
+#column2 table, #column3 table {
+  border-top: 1px solid maroon; 
+  border-bottom: 1px solid maroon;
+}
+
+#column2 th, #column3 th {
+    background: #DDF0FB; 
+    color: #1798E9;   
+    border-bottom: 1px solid maroon
+}
+
+#main
+{ background: transparent /* #FFF url(../images/main.png)  repeat-y; */
+  color: #57696F;
+}
+
+#links, #footer
+{ background: #1798E9 url(blue_linkfoot.png);
+  color: black;
+  border-color: #57696F;
+}
+
+#links a, #footer a, #links a:hover, #footer a:hover
+{ background: transparent;
+  color: black;
+}
+
+#header
+{ background: #FFF left no-repeat;
+  color: #57696F;
+  border-top-color: #57696F;
+  border-bottom-color: #1798E9;
+}
+
+#separator
+{ background: #FFF left no-repeat;
+  color: #57696F;
+  border-top-color: #57696F;
+  border-bottom-color: #1798E9;
+}
+
+#footer
+{ background: #FFF;
+  color: black;
+  border-top-color: #57696F;
+  border-bottom-color: #1798E9;
+}
+
+
+#header h2 { 
+  background: transparent;
+}
+
+h1, #column1 h1, #column2 h1, #column3 h1
+{ background: transparent;
+  color: #1798E9;
+  border-color:  #E1E1E1; 
+}
+
+
+#mymenu td a#selected, #mymenu td a#selected:hover 
+{ background:  #1798E9; /* #109CEF; */
+  color: #FFF;
+}
+
+#mymenu td a:hover {
+  background: red; /*#109CEF; */
+  color: white;
+}
+
+#content, #column2, #column2 a
+{ background: #FFF;
+  color: black;
+  border-color: #57696F;
+}
+
+#column2 a:hover
+{ background: #FFF;
+  color: #1798E9;
+  border-color: #1798E9;
+}
+
+.sidebaritem
+{ background: #DDF0FB;
+  color: #57696F;
+  border-color: #E1E1E1;
+}
+
+.sbilinks li a, .sidebaritem a
+{ 
+  color: maroon;
+} 
+
+.sbilinks li a:hover, .sidebaritem a:hover
+{ 
+    color:red
+   color: #1798E9; 
+} 
