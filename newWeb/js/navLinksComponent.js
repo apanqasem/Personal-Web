@@ -17,19 +17,19 @@ render(){
       <link rel="stylesheet" href="css/normalize.css">
       <link rel="stylesheet" href="css/main.css">
       <link rel="stylesheet" href="css/styles.processed.css">
-        <li class="nav__pill"><a href = "index.html"  class="nav__link">Home <i class="fas fa-chevron-right"></i>
+        <li class="nav__pill"><a href = "index.php"  class="nav__link">Home <i class="fas fa-chevron-right"></i>
 
 </a></li>
-        <li class="nav__pill"><a  href = "teaching.html"  class="nav__link">Teaching <i class="fas fa-chevron-right"></i>
+        <li class="nav__pill"><a  href = "teaching.php"  class="nav__link">Teaching <i class="fas fa-chevron-right"></i>
 
 </a></li>
-        <li class="nav__pill"><a href = "reasearch.html" class="nav__link">Reasearch <i class="fas fa-chevron-right"></i>
+        <li class="nav__pill"><a href = "reasearch.php" class="nav__link">Reasearch <i class="fas fa-chevron-right"></i>
 
 </a></li>
-        <li class="nav__pill"><a href = "publications.html"  class="nav__link" >Publications <i class="fas fa-chevron-right"></i>
+        <li class="nav__pill"><a href = "publications.php"  class="nav__link" >Publications <i class="fas fa-chevron-right"></i>
 
 </a></li>
-        <li class="nav__pill"><a href = "about.html"  class="nav__link" >About <i class="fas fa-chevron-right"></i>
+        <li class="nav__pill"><a href = "about.php"  class="nav__link" >About <i class="fas fa-chevron-right"></i>
 
 </a></li>
     `
