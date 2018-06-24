@@ -1,0 +1,371 @@
+@import url("https://fonts.googleapis.com/css?family=Roboto:100,400,700,900");
+body {
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+html {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+html.open {
+  overflow-y: hidden;
+  overflow: hidden;
+  position: fixed;
+}
+
+a {
+  cursor: pointer;
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+.title {
+  margin-bottom: 13px;
+}
+
+.nav {
+  top: 0;
+  position: absolute;
+  z-index: 9999;
+  background: #6a5638;
+  color: white;
+  width: 50%;
+  height: 100vh;
+  font-size: 3.5vw;
+  list-style: none;
+  left: -50%;
+}
+
+.nav.open {
+  transition: left 0.4s;
+  left: -0%;
+  box-shadow: 0 10px 40px 0 rgba(62, 57, 107, 0.3), 0 2px 9px 0 rgba(62, 57, 107, 0.2);
+}
+
+.nav.close {
+  transition: left 0.4s;
+}
+
+.nav-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 3vw;
+}
+
+.nav__pill {
+  width: 80%;
+  margin-bottom: 5%;
+}
+
+.nav__link {
+  text-decoration: none;
+  font-style: normal;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav__link:visited {
+  color: white;
+  font-weight: normal;
+}
+
+.nav__link:link {
+  color: white;
+  font-weight: normal;
+}
+
+.nav .university-logo {
+  width: 100%;
+  padding: 3vw;
+}
+
+.hamburger-menu-wrapper {
+  position: relative;
+  left: 110%;
+  top: 5%;
+}
+
+.profile {
+  text-align: center;
+  position: relative;
+  width: 90%;
+  max-width: 320px;
+}
+
+.profile__img {
+  border-radius: 100%;
+  width: 100%;
+}
+
+.profile .title {
+  font-weight: 900;
+  color: white;
+  font-size: 6vw;
+}
+
+.profile .sub-title {
+  font-size: 3vw;
+}
+
+.news {
+  margin-bottom: 10%;
+}
+
+/*
+***************************************
+
+  LIST COMPONENT STYLES
+
+
+***************************************
+*/
+
+.list__item {
+  list-style: none;
+  margin-bottom: 16px;
+  margin-top: 16px;
+}
+
+.list__item:first-child {
+  margin-top: 0px;
+}
+
+.list__item--date {
+  font-weight: bold;
+}
+
+.error {
+  background: rgba(255, 0, 0, 0.7);
+  border-radius: 10px;
+  padding: 1em;
+  color: white;
+  font-weight: bold;
+}
+
+.grid {
+  left: 0;
+  position: relative;
+  transition: left 0.4s;
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem 2.5rem 0 2.5rem;
+  padding-top: 15%;
+}
+
+.grid.open {
+  position: relative;
+  left: 50%;
+}
+
+.title {
+  color: #6a5638;
+  display: inline-block;
+  font-size: 1.9rem;
+  letter-spacing: .1rem;
+  border-bottom: 0.15rem solid #6a5638;
+}
+
+.title--side-block {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.sub-title {
+  font-size: 1rem;
+}
+
+.sub-title--profile {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid white;
+  margin-bottom: 10%;
+}
+
+section {
+  grid-area: main;
+}
+
+aside {
+  grid-area: aside;
+}
+
+aside .side-block {
+  background: #f5f5f5;
+  border-radius: .5rem;
+  box-shadow: 0 0.25rem 0.125rem 0 rgba(54, 53, 52, 0.1);
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+aside .side-block-wrapper {
+  position: sticky;
+  top: 5rem;
+}
+
+footer {
+  margin: 2.5rem -2.5rem 0 -2.5rem;
+  display: flex;
+  flex-direction: column;
+  grid-area: footer;
+  text-align: center;
+  padding: 2rem 0 0;
+  background: #363534;
+  color: white;
+  font-size: .9rem;
+  font-weight: bold;
+  position: relative;
+}
+
+footer a {
+  text-decoration: none;
+  font-style: normal;
+}
+
+footer .footer-banner {
+  width: 100%;
+  align-self: flex-end;
+  margin-top: 5%;
+  background: #2b2b2b;
+  padding: 1rem;
+}
+
+footer .footer-banner img {
+  width: 60%;
+}
+
+.top-button {
+  width: 12%;
+  position: sticky;
+  position: -webkit-sticky;
+  z-index: 99;
+  top: 90%;
+  background: black;
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  box-shadow: 0px 1px 15px rgba(0, 0, 0, 0.3);
+  padding: 10px;
+  margin-left: auto;
+  margin-right: auto;
+  left: 0;
+  right: 0;
+}
+
+.top-button .fa-arrow-up {
+  color: white;
+}
+
+.top-button.open {
+  display: none;
+}
+
+@media (min-width: 700px) {
+  .grid {
+    padding: 7rem 7rem 0 7rem;
+  }
+  footer {
+    margin: 7rem -7rem 0 -7rem;
+  }
+  .nav {
+    width: 40%;
+    left: -40%;
+  }
+  .nav .university-logo {
+    width: 90%;
+  }
+  .nav__pill {
+    font-size: 3vw;
+  }
+  .profile .title {
+    font-size: 5vw;
+  }
+  .profile .sub-title {
+    font-size: 3vw;
+  }
+}
+
+@media (min-width: 900px) {
+  .grid {
+    padding: 5rem 10rem 0 10rem;
+  }
+  footer {
+    margin: 5rem -10rem 0 -10rem;
+  }
+}
+
+@media (min-width: 1388px) {
+  nav {
+    max-width: 245px;
+  }
+  .news .list {
+    padding-left: 3%;
+  }
+  .profile__img {
+    width: 80%;
+  }
+  .nav .university-logo {
+    width: 100%;
+  }
+  body {
+    display: flex;
+  }
+  .grid {
+    width: 100%;
+    padding: 5rem 2rem 0 0rem;
+  }
+  .main-wrap {
+    display: flex;
+    flex-direction: row;
+  }
+  .main-wrap section {
+    margin-left: 5%;
+    width: 697px;
+    margin-right: 6%;
+  }
+  .main-wrap aside .side-block-wrapper {
+    width: 300px;
+  }
+  footer {
+    display: block;
+  }
+  footer .footer-banner {
+    margin-top: 20px;
+  }
+  footer .footer-banner img {
+    width: 15%;
+  }
+  .nav {
+    box-shadow: 0 10px 40px 0 rgba(62, 57, 107, 0.3), 0 2px 9px 0 rgba(62, 57, 107, 0.2);
+    width: 100%;
+    position: sticky;
+    left: 0;
+  }
+  .nav__pill {
+    width: 12rem;
+  }
+  .nav__link {
+    font-size: 1.1rem;
+  }
+  .nav-container {
+    padding: 23px;
+  }
+  .profile {
+    width: 100%;
+  }
+  .profile .title {
+    font-size: 1.9rem;
+  }
+  .profile .sub-title {
+    font-size: .9rem;
+  }
+  .hamburger-menu-wrapper,
+  .top-button {
+    display: none;
+  }
+}

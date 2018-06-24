@@ -1,0 +1,245 @@
+body:after {
+  transition: .6s;
+  display: none;
+  content: '';
+  position: fixed;
+  /* Stay in place */
+  z-index: -1;
+  /* Sit on top */
+  padding-top: 100px;
+  /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%;
+  /* Full width */
+  height: 100%;
+  /* Full height */
+  overflow: auto;
+  /* Enable scroll if needed */
+  background-color: black;
+  /* Fallback color */
+  background-color: rgba(0, 0, 0, 0.7);
+  /* Black w/ opacity */
+}
+
+body.open {
+  overflow-y: hidden;
+}
+
+body.open:after {
+  display: initial;
+  z-index: 4;
+  /* Sit on top */
+}
+
+.hide {
+  position: relative;
+  left: -9999px;
+  opacity: 0;
+  transition: .0s !important;
+}
+
+.hamburger-menu {
+  width: 30px;
+  height: 25px;
+  position: absolute;
+}
+
+.hamburger-menu span {
+  z-index: 1;
+  content: '';
+  width: 30px;
+  height: 4px;
+  border-radius: 100px;
+  background: #6a5638;
+  position: absolute;
+}
+
+.hamburger-menu.open span:nth-child(1) {
+  width: 30px;
+  top: 0px;
+}
+
+.hamburger-menu.open span:nth-child(2) {
+  width: 25px;
+  top: 10px;
+}
+
+.hamburger-menu.open span:nth-child(3) {
+  width: 20px;
+  top: 20px;
+}
+
+.hamburger-menu.close span:nth-child(1) {
+  top: -900px;
+  transform: rotate(135deg);
+}
+
+.hamburger-menu.close span:nth-child(2) {
+  top: -900px;
+  transform: rotate(-135deg);
+}
+
+@keyframes pull {
+  0% {
+    left: 0;
+  }
+  30% {
+    left: -10px;
+  }
+  60% {
+    opacity: .2;
+  }
+  80% {
+    left: 58px;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes pull-rewind {
+  0% {
+    opacity: 0;
+  }
+  30% {
+    left: 58px;
+  }
+  60% {
+    opacity: .2;
+  }
+  80% {
+    right: 10px;
+  }
+  100% {
+    left: 0;
+  }
+}
+
+@keyframes fall {
+  0% {
+    top: -50px;
+    opacity: 0;
+  }
+  100% {
+    top: 10px;
+    opacity: 1;
+  }
+}
+
+@keyframes fall-rewind {
+  0% {
+    top: 10px;
+    opacity: .5;
+  }
+  100% {
+    top: -50px;
+    opacity: 0;
+  }
+}
+
+.hamburger-menu.open.clicked span {
+  background: white;
+}
+
+.hamburger-menu.open.clicked span:nth-child(1) {
+  animation: pull 0.5s cubic-bezier(0.84, 0, 0.14, 0.91);
+  animation-fill-mode: forwards;
+}
+
+.hamburger-menu.open.clicked span:nth-child(2) {
+  animation: pull 0.5s cubic-bezier(0.84, 0, 0.14, 0.91);
+  animation-fill-mode: forwards;
+  animation-delay: .1s;
+}
+
+.hamburger-menu.open.clicked span:nth-child(3) {
+  animation: pull 0.5s cubic-bezier(0.84, 0, 0.14, 0.91);
+  animation-fill-mode: forwards;
+  animation-delay: .16s;
+}
+
+.hamburger-menu.open.clicked-rewind span {
+  background: #6a5638;
+}
+
+.hamburger-menu.open.clicked-rewind span:nth-child(1) {
+  animation: pull-rewind 0.5s cubic-bezier(0.84, 0, 0.14, 0.91);
+  animation-fill-mode: backwards;
+  animation-delay: .16s;
+}
+
+.hamburger-menu.open.clicked-rewind span:nth-child(2) {
+  animation: pull-rewind 0.5s cubic-bezier(0.84, 0, 0.14, 0.91);
+  animation-fill-mode: backwards;
+  animation-delay: .1s;
+}
+
+.hamburger-menu.open.clicked-rewind span:nth-child(3) {
+  animation: pull-rewind 0.5s cubic-bezier(0.84, 0, 0.14, 0.91);
+  animation-fill-mode: backwards;
+}
+
+.hamburger-menu.close.clicked span {
+  background: white;
+}
+
+.hamburger-menu.close.clicked span:nth-child(1) {
+  animation: fall 0.5s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: forwards;
+}
+
+.hamburger-menu.close.clicked span:nth-child(2) {
+  animation: fall 0.5s ease-out;
+  animation-delay: .7s;
+  animation-fill-mode: forwards;
+}
+
+.hamburger-menu.close.clicked-rewind span {
+  background: #6a5638;
+}
+
+.hamburger-menu.close.clicked-rewind span:nth-child(1) {
+  animation: fall-rewind 0.5s ease-out;
+  animation-fill-mode: backwards;
+}
+
+.hamburger-menu.close.clicked-rewind span:nth-child(2) {
+  animation: fall-rewind 0.5s ease-out;
+  animation-delay: .1s;
+  animation-fill-mode: backwards;
+}
+
+@media (min-width: 700px) {
+  span {
+    width: 50px;
+  }
+  .hamburger-menu.open span {
+    height: 6px;
+  }
+  .hamburger-menu.open span:nth-child(1) {
+    width: 50px;
+    top: 0px;
+  }
+  .hamburger-menu.open span:nth-child(2) {
+    width: 45px;
+    top: 13.5px;
+  }
+  .hamburger-menu.open span:nth-child(3) {
+    width: 40px;
+    top: 27px;
+  }
+  .hamburger-menu.close span {
+    width: 50px;
+    height: 6px;
+  }
+  .hamburger-menu.close span:nth-child(1) {
+    top: -900px;
+    transform: rotate(135deg);
+  }
+  .hamburger-menu.close span:nth-child(2) {
+    top: -900px;
+    transform: rotate(-135deg);
+  }
+}

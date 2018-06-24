@@ -1,0 +1,409 @@
+$black: #363534;
+$light-black:#2b2b2b;
+$gold: #6a5638;
+$marron: #501214;
+$grey: #a6a699;
+$light-grey:#f5f5f5;
+$tan: #e8e3db;
+
+$shadow1:0 10px 40px 0 rgba(62,57,107,0.3), 0 2px 9px 0 rgba(62,57,107,0.2);
+$shadow-before:0 10px 40px 0 rgba(62,57,107,0.07), 0 2px 9px 0 rgba(62,57,107,0.06);
+$shadow-after:0 10px 40px 0 rgba(62,57,107,0.07), 0 2px 9px 0 rgba(62,57,107,0.06);
+$shadow-bottom:0 0.25rem 0.125rem 0 rgba($black,.1);
+$shadow3:0 10px 40px 0 rgba(white,0.07), 0 2px 9px 0 rgba(white,0.06);
+
+$quick:.4s;
+
+@import url('https://fonts.googleapis.com/css?family=Roboto:100,400,700,900');
+
+body{
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+
+}
+
+html {
+    max-width: 100%;
+    overflow-x: hidden;
+  &.open{
+    //disable scroll when menu is open
+    overflow-y:hidden;
+    overflow:hidden;
+    position:fixed;
+  }
+}
+
+a{
+  cursor:pointer;
+}
+
+
+p{
+  margin-bottom: 16px;
+}
+.title{
+  margin-bottom: 13px;
+}
+// nav section
+.nav{
+  top: 0;
+  
+  position: absolute;
+  z-index: 9999;
+  background: $gold;
+  color: white;
+  width: 50%;
+  height: 100vh;
+  font-size: 3.5vw;
+  list-style: none;
+  left:-50%;
+  &.open{
+   transition: left $quick;
+   left:-0%;
+   box-shadow: $shadow1;
+  }
+  &.close{
+    transition: left $quick;
+  }
+  &-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3vw;
+  }
+  &__pill{
+     width: 80%;
+     margin-bottom:5%;
+  }
+  &__link{
+    text-decoration:none;
+    font-style: normal;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    &:visited{
+      color: white;
+      font-weight: normal;
+    }
+    &:link{
+      color: white;
+      font-weight: normal;
+    }
+    
+ 
+  }
+  .university-logo{
+    width: 100%;
+    padding: 3vw;
+  }
+}
+
+.hamburger-menu-wrapper{
+  position: relative;
+  left: 110%;
+  top: 5%;
+}
+
+.profile{
+  text-align: center;
+  position: relative;
+  width:90%;
+  max-width: 320px;
+  &__img{
+    border-radius: 100%;
+    width: 100%;
+  }
+  .title{
+    font-weight: 900;
+    color:white;
+    font-size:6vw;
+  }
+  .sub-title{
+    font-size: 3vw;
+  }
+  
+}
+
+.news{
+  //might not use
+  margin-bottom: 10%;
+}
+
+/*
+***************************************
+
+  LIST COMPONENT STYLES
+
+
+***************************************
+*/
+.list{
+    
+    &__item{
+      list-style: none;
+      margin-bottom: 16px;
+      margin-top: 16px;
+      &:first-child{
+        margin-top: 0px;
+      }
+      &--date{
+        font-weight: bold;
+      }
+    }
+  }
+
+.error{
+  background: rgba(255,0,0,.7);
+  border-radius: 10px;
+  padding:1em;
+  color: white;
+  font-weight:bold;
+}
+
+// Main section
+
+.grid{
+  left: 0;
+  position: relative;
+  transition: left $quick;
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem 2.5rem 0 2.5rem;
+  padding-top: 15%;
+  &.open{
+    position: relative;
+    left:50%;
+  }
+}
+.title {
+  color: $gold;
+  display: inline-block;
+  font-size: 1.9rem;
+  letter-spacing: .1rem;
+  border-bottom: .15rem solid $gold;
+  &--side-block{
+    font-weight: bold;
+    font-size: 1rem;
+  }
+}
+  
+.sub-title {
+  font-size: 1rem;
+  &--profile{
+    padding-bottom: 1rem;
+    border-bottom: 1px solid white;
+    margin-bottom: 10%;
+  }
+}
+  
+
+section{
+  grid-area: main;
+}
+aside{
+  grid-area: aside;
+  
+.side-block{
+  //width: 18rem;
+  background: $light-grey;
+  border-radius: .5rem;
+  box-shadow:$shadow-bottom;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  &-wrapper{
+     position:sticky;
+     top: 5rem;;
+  }
+}
+
+}
+
+footer {
+  margin: 2.5rem -2.5rem 0 -2.5rem;
+  display: flex;
+  flex-direction: column;
+  grid-area: footer;
+  text-align: center;
+  padding: 2rem 0 0;
+  background: $black;
+  color: white;
+  font-size: .9rem;
+  font-weight: bold;
+  position: relative;
+  a{
+      text-decoration: none;
+      font-style: normal;
+  }
+  .footer-banner{
+    width:100%;
+    align-self: flex-end;
+    margin-top: 5%;
+    background: $light-black;
+    padding: 1rem;
+    img{
+      width: 60%;
+    }
+  }
+}
+
+//top button
+.top-button{
+    width: 12%;
+    position: sticky;
+    position: -webkit-sticky;
+    z-index: 99;
+    top: 90%;
+    background: black;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    box-shadow: 0px 1px 15px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    left: 0;
+    right: 0;
+    .fa-arrow-up{
+      color: white;
+    }
+    &.open{
+      display: none;
+  }
+}
+//Fluid typography curtosey of Mike Riethmuller
+// p {
+//   font-size: 14px;
+// }
+
+// @media screen and (min-width: 320px) {
+//   p {
+//     font-size: calc(14px + 8 * ((100vw - 320px) / 960));
+//   }
+// }
+
+// @media screen and (min-width: 1280px) {
+//   p {
+//     font-size: 20px;
+//   }
+// }
+
+
+// Media queries
+@media(min-width: 700px){
+  .grid{
+     padding: 7rem 7rem 0 7rem;
+  }
+  footer{
+    margin: 7rem -7rem 0 -7rem;
+  }
+  .nav{
+    width:40%;
+    left:-40%;
+   .university-logo{
+     width: 90%;
+   }
+    &__pill{
+      font-size: 3vw;
+    }
+  }
+  
+  .profile{
+    .title{
+      font-size:5vw;
+    }
+    .sub-title{
+      font-size: 3vw;
+    }
+  }
+
+}
+
+@media(min-width: 900px){
+   .grid{
+     padding: 5rem 10rem 0 10rem;
+  }
+  footer{
+    margin: 5rem -10rem 0 -10rem;
+  }
+}
+
+@media(min-width: 1388px){
+  nav{
+    max-width:245px;
+   }
+ 
+  .news .list{
+    padding-left: 3%;
+  }
+  .profile__img{
+    width: 80%;
+  }
+  .nav .university-logo{
+    width: 100%;
+  }
+  body{
+    display:flex;
+  }
+  .grid{
+    width: 100%;
+    padding:5rem 2rem 0 0rem;
+  }
+  .main-wrap{
+    display: flex;
+    flex-direction: row;
+    section{
+      margin-left: 5%;
+      //width: 60%;
+      width: 697px;
+      margin-right: 6%;
+      //max-width: 1093px;
+    }
+    aside{
+      .side-block-wrapper{
+        width: 300px;
+      }
+    }
+  
+  }
+  footer{
+    display: block;
+    .footer-banner{
+      margin-top: 20px;
+      img{
+        width: 15%;
+      }
+    }
+  }
+  .nav{
+    box-shadow: $shadow1;
+    width: 100%;
+    position: sticky;
+    left:0;
+    &__pill{
+      width: 12rem;
+    }
+    &__link{
+      font-size: 1.1rem;
+    }
+    &-container{
+      padding: 23px;
+    }
+  }
+  .profile{
+    width: 100%;
+    .title{
+      font-size: 1.9rem;
+    }
+    .sub-title{
+      font-size: .9rem;
+    }
+  }
+  .hamburger-menu-wrapper,.top-button{
+    display:none;
+  }
+}
+
+@media(min-width:2000px){
+
+}
