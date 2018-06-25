@@ -290,12 +290,49 @@ footer .footer-banner img {
   }
 }
 
-@media (min-width: 900px) {
+@media (min-width: 750px) {
   .grid {
-    padding: 5rem 10rem 0 10rem;
+    padding: 1rem 4rem 0 4rem;
+  }
+  nav {
+    max-width: 245px;
+  }
+  .nav {
+    box-shadow: 0 10px 40px 0 rgba(62, 57, 107, 0.3), 0 2px 9px 0 rgba(62, 57, 107, 0.2);
+    width: 100%;
+    position: sticky;
+    left: 0;
+  }
+  .nav__pill {
+    width: 12rem;
+  }
+  .nav__link {
+    font-size: 1.1rem;
+  }
+  .nav-container {
+    padding: 23px;
+  }
+  .profile {
+    width: 100%;
+  }
+  .profile .title {
+    font-size: 1.9rem;
+  }
+  .profile .sub-title {
+    font-size: .9rem;
+  }
+  .hamburger-menu-wrapper,
+  .top-button {
+    display: none;
+  }
+  body {
+    display: flex;
   }
   footer {
     margin: 5rem -10rem 0 -10rem;
+  }
+  footer-meta {
+    font-size: 92%;
   }
 }
 
