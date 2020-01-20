@@ -25,11 +25,9 @@
 	  </p>
 	    <h2>Current Projects</h2>
 	      <ul style="padding-left:20px">
+		<li>Heterogeneous Computing</li> 
 		<li><a href="http://compilers.cs.txstate.edu/autotuning.php">Machine Learning-based Autotuning</a></li> 
 		<li><a href="http://compilers.cs.txstate.edu/or.php">Adaptive Algorithms for Optimization Problems in OR</a></li>
-		<li><a href="http://compilers.cs.txstate.edu/memory_hierarchy_gpu.php">GPU Memory Hierachy Management</a></li>
-		<li><a href="http://cs.txstate.edu/~yl12/CRI/">Shared High-Performance Data Center</a></li>
-		<li><a href="http://compilers.cs.txstate.edu/power_aware_scheduling.php">Power-aware Task Scheduling</a></li>
 		</ul>
 
 
@@ -41,6 +39,8 @@
 	  </p>
 	  <h2>Current Projects</h2>
 	  <ul style="padding-left:20px">
+	    <li><a href="http://touch.cs.txstate.edu">ToUCH: Teaching Undergraduates Collaborative and
+	    Heterogeneous Computing</a></li>
 	    <li><a href="http://tues.cs.txstate.edu">Integrating parallelism in the undergraduate curriculum</a></li>
 	    <li><a href="http://journalists.org/next-gen/challenge-fund/2014-15-winners/winner-texas-state-university/">TexasMusicVis</li>  
 	  </ul>

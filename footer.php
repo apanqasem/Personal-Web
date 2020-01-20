@@ -1,5 +1,5 @@
       <img class="center" style="width: 730px; height: 5px;" alt="" src="images/aquabar.jpg"/>
-      copyright &copy; 2007-2017 <a href="http://www.cs.txstate.edu/~aq10">Apan Qasem</a>
+      copyright &copy; 2007-2020 <a href="http://www.cs.txstate.edu/~aq10">Apan Qasem</a>
       &middot <a
       href="http://creativecommons.org/licenses/by-nc/4.0/">Creative Commons
       Non-Commercial</a> &middot

@@ -1,7 +1,7 @@
     <div id="header">
-      <img id="mugshot" onmouseover="runcode()" onmouseout="runcode()" src="images/apan.jpg"/>
+      <img id="mugshot" onmouseover="runcode()" onmouseout="runcode()" src="images/apan_2015.jpg"/>
       <h1>Apan Qasem</h1>
-      <h2>Associate Professor</h2>
+      <h2>Associate Professor and Associate Chair</h2>
       <h2>Department of Computer Science</h2>
       <h2>Texas State University</h2>
       <h4>apan "AT" txstate &middot edu </h4>
@@ -21,7 +21,7 @@
 <script>
  function runcode() {
    if (document.getElementById("mugshot").src.match("dark"))
-    document.getElementById("mugshot").src = "images/apan.jpg"
+    document.getElementById("mugshot").src = "images/apan_2015.jpg"
   else
     document.getElementById("mugshot").src = "images/apan_dark1.jpg"
  }

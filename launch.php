@@ -16,9 +16,10 @@
 	<div id="mymenu">
 	  <table>
 	    <td><a href="http://www.cs.txstate.edu/~aq10">HOME</a></td>
-	    <td><a href="http://www.cs.txstate.edu/~aq10/cs4318">CS4318</a></td>
+	    <!-- <td><a href="http://www.cs.txstate.edu/~aq10/cs7331">CS7331</a></td> -->
 	    <td><a href="http://www.cs.txstate.edu/~aq10/cs3339">CS3339</a></td>
-	    <td><a href="https://github.com/login">GIT</a></td>
+	    <td><a href="https://github.com/login">github</a></td>
+	    <td><a href="https://git.txstate.edu">Tx State git</a></td>
 	    <td><a href="http://my3.statcounter.com/project/">STATS</a></td>
 	  </table>
 	</div>
@@ -33,7 +34,6 @@
             <li><a href="https://www.bankofamerica.com">Bank of America</a></li> 
 	    <li><a href="https://chaseonline.chase.com/">Chase</a></li>
 	    <li><a href="http://www.citicards.com">Citibank</a></li>
-	    <li><a href="http://mint.com">Mint</a></li>
 	    <h1></h1>
             <li><a href="http://progressive.com">Progressive</a></li>
 	    <li><a href="http://www.texasonline.com/portal/tol">Texas DMV</a></li>
@@ -48,16 +48,17 @@
 	<div id="column2">
 	  <ul style="padding-left:20px">	  
 	    <li><a href="http://www.united.com/">United</a></li>
-	    <li><a href="https://www.southwest.com">Soutwest</a></li>
+	    <li><a href="http://aa.com/">American</a></li>
+	    <li><a href="https://www.southwest.com">Southwest</a></li>
 	  </ul>
  	  <h1></h1>
 	  <ul style="padding-left:20px">	  
 	    <li><a href="http://www.texas.aaa.com">AAA</a></li>
 	    <li><a href="http://hhonors3.hilton.com/en/index.html">Hilton Honors</a></li>
-	    <li><a href="https://www.hyatt.com/gp/en/account/sign_in.jsp">Hyatt Passport</a?</li>
-	    <li><a href="https://www.marriott.com">Marriott Rewards</a?</li>
-	    <li><a href="https://www.accorhotels.com/">Sofitel</a?</li>
-	    <li><a herf="https://www.wyndhamhotels.com/wyndham-rewards">Wyndham</a?</li>
+	    <li><a href="https://www.hyatt.com/gp/en/account/sign_in.jsp">Hyatt Passport</a></li>
+	    <li><a href="https://www.marriott.com">Marriott Rewards</a></li>
+	    <li><a href="https://www.accorhotels.com/">Accor</a></li>
+	    <li><a href="https://www.wyndhamhotels.com/wyndham-rewards">Wyndham</a></li>
 
 								 <h1></h1>
 	    <li><a href="http://my.worldvision.org/">World Vision</a></li>
@@ -72,16 +73,14 @@
 	
 	<div id="column2">
 	  <ul style="padding-left:20px">
-            <li><a href="http://www.txstate.edu">School</a></li>	    
 	    <li><a href="http://www.cs.txstate.edu">CS</a></li>
 	    <li><a href="https://ssb.txstate.edu/">Banner</a></li>
 	    <li><a href="https://next.mycatalog.txstate.edu/wen/?">CLSS</a></li>
+	    <li><a href="http://next.mycatalog.txstate.edu/courseadmin">Catalog Change</a></li>
 	    <li><a href="https://ibis.sap.txstate.edu/irj/portal">SAP</a></li>
 	    <li><a href="https://outlook.office365.com">Bobcat Mail</a></li>
 	    <li><a href="https://tracs.txstate.edu/portal">TRACS</a></li>
 	    <li><a href="http://facultyqualifications.its.txstate.edu/">Faculy Qual</a></li>
-	    <li><a href="http://next.mycatalog.txstate.edu/courseadmin">Catalog Change</a></li>
-	    <li><a href="password.amd.com">AMD Pass Manager</a></li>
 	  </ul>
 	    <h1></h1>
 	    <ul style="padding-left:20px">	

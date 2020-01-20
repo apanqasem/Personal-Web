@@ -21,17 +21,14 @@
 	  <p>My research interests lie in the areas of automated performance tuning (autotuning), machine learning, GPGPU, energy efficiency and computer science education. My research has received support from the National Science Foundation (including a CAREER award), Department of Energy, Semiconductor Research Consortium (SRC), Nvidia, Intel and IBM (including a Faculty Award).   
 </p>
 
-<p>I regularly teach the undergraduate and graduate compilers courses and
-  serve as the coordinator of the CS I course.</p> 
+<!-- <p>I regularly teach the undergraduate and graduate compilers courses and -->
+<!--   serve as the coordinator of the CS I course.</p>  -->
 
-<p>I joined Texas State in 2007 after finishing my Ph.D. at <a href="http://www.cs.rice.edu">Rice University</a>. My dissertation was supervised by <a href="http://www.nytimes.com/2007/02/09/obituaries/09kennedy.html?ex=1328677200&en=e29dc54222308f46&ei=5090&partner=rssuserland&emc=rss">Ken Kennedy</a> and <a href="www.cs.rice.edu/~johnmc">John Mellor-Crummey</a>
+<p>I joined Texas State in 2007 after finishing my Ph.D. at <a href="http://www.cs.rice.edu">Rice University</a>. My dissertation was supervised by <a href="http://www.nytimes.com/2007/02/09/obituaries/09kennedy.html?ex=1328677200&en=e29dc54222308f46&ei=5090&partner=rssuserland&emc=rss">Ken Kennedy</a> and <a href="http://www.cs.rice.edu/~johnmc">John Mellor-Crummey</a>
 	  </p>
 
 	</div>
 	<div id="column1">
-          <div class="sidebaritem" style="font-size: 11px">
-            <?php include 'sidebar_announce.php'; ?>
-          </div>
           <div class="sidebaritem" style="font-size: 11px">
             <?php include 'sidebar_teaching.php'; ?>
           </div>
@@ -39,9 +36,9 @@
             <?php include 'sidebar_contact.php'; ?>
 	  </div>
 	</div>
-	  <div id="column2">
-	    <?php include 'sidebar_news.php'; ?>	  
-	  </div>
+	  <!-- <div id="column2"> -->
+	  <!--   <?php include 'sidebar_news.php'; ?>	   -->
+	  <!-- </div> -->
       </div>
       <div id="footer">
 	<?php include 'footer.php'; ?>

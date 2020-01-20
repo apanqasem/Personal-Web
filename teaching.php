@@ -12,21 +12,20 @@
       <div id="content">
 	<div id="column2">
 
-	  <h1>Spring 2017</h1>
+	  <h1>Spring 2020</h1>
 	  <p><a href="cs3339/">CS3339 : Computer Architecture</a><br/>
-	    Lectures: M, W : 2:00 - 3:20</p>
-	  <p><a href="cs4318/">CS4318 : Program Translators</a><br/>
-	    Lectures: M, W : 5:00 - 6:20</p>
-	  <p><a href="cs5331/">CS5331 : Crafting Compilers</a><br/>
-	    Lectures: M, W : 5:00 - 6:20</p>
+	    Lectures: <br/>
+	    Section 251 M, W : 12:30 - 1:50<br/>
+	    Section 252 M, W : 3:30 - 4:50<br/>
+	  </p>
 
 	  <h1>Previously taught at TX State</h1>
 	  <ul style="padding-left: 25px">
 	    <li>CS1428: Foundations of Computer Science, FA '07-'09</li>
-	    <li>CS1428: Foundations of Computer Science (Honors), FA '10-'14</li>
-	    <li>CS3339: Computer Architecture, SP '10-'15</li>
-	    <li>CS4318: Program Translators, SP '08-'15</li>
-	    <li>CS5331: Crafting Compilers, SP '08-'15</li>
+	    <li>CS1428: Foundations of Computer Science (Honors), FA '10-'19</li>
+	    <li>CS3339: Computer Architecture, SP '10-'19</li>
+	    <li>CS4318: Program Translators, SP '08-'17</li>
+	    <li>CS5331: Crafting Compilers, SP '08-'17</li>
 	    <li>CS4350: Unix Systems Programming, SP '08, FA '10-'12</li>
 	    <li>MC4382T: Coding and Data Skills for Communicators FA '14</li>
 	  </ul>
