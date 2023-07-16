@@ -7,7 +7,6 @@
       <p>    
 	Office: Comal 307D.2<br/>
 	Phone: (512) 245-0347<br/>
-	Fax: (512) 245-8750<br/>
 	E-mail: apan "AT" txstate &middot edu
       </p>
 

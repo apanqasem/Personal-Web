@@ -25,14 +25,6 @@ TXST. I lead the <a href="http://compilers.cs.txstate.edu">Compilers Research
 Semiconductor Research Consortium (SRC), AMD, NVIDIA, Intel and IBM (including
 a Faculty Award in 2008). 
 
-<!-- He has co-authored over 50 peer-reviewed publications including four that won best paper awards. He won -->
-<!-- 	    the Presidential -->
-<!-- Distinction Award for Excellence in Teaching at Texas State in 2012 and has -->
-<!-- 	    been selected as -->
-<!-- Favorite Professor by the Alpha Chi National Honor Society on four -->
-<!-- 	    occasions. He currently serves as -->
-<!-- his department's Associate Chair.  -->
-
 <p>
 In 2015, I was a Visiting Professor at University of Edinburgh, School of
 	    Informatics working under the guidance of <a href="https://www.dcs.ed.ac.uk/home/mob/">Mike O' Boyle</a>. From
