@@ -1,5 +1,5 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <title>Apan Qasem - Academic Genealogy</title>
     <!-- include for common head elements -->
@@ -16,7 +16,7 @@
 	  <h1>Academic Genealogy</h1>
 	  <table>
 	    <tr>
-	      <td><a href="http://genealogy.math.ndsu.nodak.edu/html/id.phtml?id=12540">J. J. Von Littrow,</a></td>
+	      <td><color="maroon"><a href="http://genealogy.math.ndsu.nodak.edu/html/id.phtml?id=12540">J. J. Von Littrow,</a></td>
 	      <td>Moscow State University</td>
               <td> ????</td>
 	    </tr>

@@ -1,5 +1,5 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <title>Apan Qasem - Research</title>
     <!-- include for common head elements -->
@@ -42,7 +42,8 @@
 	    <li><a href="http://touch.cs.txstate.edu">ToUCH: Teaching Undergraduates Collaborative and
 	    Heterogeneous Computing</a></li>
 	    <li><a href="http://tues.cs.txstate.edu">Integrating parallelism in the undergraduate curriculum</a></li>
-	    <li><a href="http://journalists.org/next-gen/challenge-fund/2014-15-winners/winner-texas-state-university/">TexasMusicVis</li>  
+	    <li><a href="https://journalists.org/projects/texas-state-university-2014-challenge-fund/">TexasMusicVis:
+	    Musci, Data and Storytelling</a></li>  
 	  </ul>
 	  
 	</div>

@@ -33,15 +33,12 @@
 	    <li><a href="https://www.wireless.att.com/">ATT</a></li>
             <li><a href="https://www.bankofamerica.com">Bank of America</a></li> 
 	    <li><a href="https://chaseonline.chase.com/">Chase</a></li>
-	    <li><a href="http://www.citicards.com">Citibank</a></li>
-	    <h1></h1>
-            <li><a href="http://progressive.com">Progressive</a></li>
-	    <li><a href="http://www.texasonline.com/portal/tol">Texas DMV</a></li>
+	    <li><a href="https://www.libertymutual.com/">Liberty Mutual</a></li>
+	    <li><a href="https://renew.txdmv.gov">Texas DMV</a></li>
 	    <li><a href="https://www.txtag.org">Tx Tag</a></li>
  	    <h1></h1>
-	    <li><a href="https://members.hcsc.net/wps/portal/bam">BCBS</a>
-	    <li><a href="https://www.myuhc.com/member">United Health</a></li>
-	    <li><a href="https://www.caremark.com/wps/myportal/HOMEPAGE">Caremark</a></li>
+	    <li><a href="http://healthselect.bcbstx.com">BCBSTX</a>
+	    <li><a href="https://www.cvs.com">CVS</a></li>
 	  </ul>
       </div>
 	     
@@ -49,7 +46,6 @@
 	  <ul style="padding-left:20px">	  
 	    <li><a href="http://www.united.com/">United</a></li>
 	    <li><a href="http://aa.com/">American</a></li>
-	    <li><a href="https://www.southwest.com">Southwest</a></li>
 	  </ul>
  	  <h1></h1>
 	  <ul style="padding-left:20px">	  
@@ -73,13 +69,13 @@
 	
 	<div id="column2">
 	  <ul style="padding-left:20px">
+	    <li><a href="https://www.library.txstate.edu/">Library</a></li>
+	    <li><a href="https://canvas.txstate.edu">Canvas</a></li>
 	    <li><a href="http://www.cs.txstate.edu">CS</a></li>
-	    <li><a href="https://ssb.txstate.edu/">Banner</a></li>
+	    <li><a href="https://ssb.txstate.edu/prod/twbkwbis.P_WWWLogin">Banner</a></li>
 	    <li><a href="https://next.mycatalog.txstate.edu/wen/?">CLSS</a></li>
 	    <li><a href="http://next.mycatalog.txstate.edu/courseadmin">Catalog Change</a></li>
 	    <li><a href="https://ibis.sap.txstate.edu/irj/portal">SAP</a></li>
-	    <li><a href="https://outlook.office365.com">Bobcat Mail</a></li>
-	    <li><a href="https://tracs.txstate.edu/portal">TRACS</a></li>
 	    <li><a href="http://facultyqualifications.its.txstate.edu/">Faculy Qual</a></li>
 	  </ul>
 	    <h1></h1>
@@ -109,11 +105,13 @@
 	  <h1></h1>
 	  <ul style="padding-left:20px">	  
 	    <li><a href="https://developer.apple.com/membercenter">Apple Dev</a></li>
+	    <li><a href="https://developer.nvidia.com/">NVIDIA Dev</a></li>
+	    <li><a href="https://www.intel.com/content/www/us/en/developer/overview.html">Intel Dev</a></li>
 	  </ul>
 	   <h1></h1>
 	   <ul style="padding-left:20px">  
 	     <li><a href="https://myacm.acm.org/dashboard.cfm?svc=curr">ACM</a></li>
-	   <li><a href="http://www.ieee.org/myieee">IEEE</a></li>
+	   <li><a href="https://ieee-collabratec.ieee.org/">IEEE</a></li>
 	  </ul>
 	</div>
 	  
