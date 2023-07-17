@@ -15,35 +15,33 @@
 	  <h1>Compilers Research Lab (CRL)</h1>
 
 	  <p> 
-	    The Compilers Research Lab (CRL) conducts research on a variety
-	    of problems in the area of high-performance computing. The main
-	    research goal of the group is to develop adaptive software
-	    technology that can increase programmer productivity, improve
-	    application performance and reduce power consumption on
-	    increasingly heterogeneous HPC architectures. Details on our
-	    current work can be found at the CRL <a href="http://compilers.cs.txstate.edu">website</a>. 
+	    CRL is engaged in tackling a range of research problems in the
+	    borad area of high-performance computing. Our current research 
+	    focuses on building  machine-learning compilers and runtime
+	    systems for increasing programmer productivity, improving
+	    application performance and energy efficiency on increasingly
+	    heterogeneous HPC architectures. More info at
+	    the <a href="http://compilers.cs.txstate.edu">CRL website</a>. 
 	  </p>
-	    <h2>Current Projects</h2>
-	      <ul style="padding-left:20px">
-		<li>Heterogeneous Computing</li> 
-		<li><a href="http://compilers.cs.txstate.edu/autotuning.php">Machine Learning-based Autotuning</a></li> 
-		<li><a href="http://compilers.cs.txstate.edu/or.php">Adaptive Algorithms for Optimization Problems in OR</a></li>
-		</ul>
 
 
 	  <h1>CS Education</h1>
-	  <p>My educational research activities strive to develop pedagogical
-	  tools and techniques that (i) enable easier integration of contemporary topics into the undergraduate
-	  computer science curriculum and (ii) make computer science concepts
-	  more accessible to non-majors. 
+	  <p>I am heavily invested in BPC. My educational research activities aim to develop pedagogical
+	  tools and techniques that (i) enable easier integration of contemporary topics into the
+	  computer science curriculum (ii) make computer science concepts
+	  more accessible to non-majors and (iii) increase the participation
+	  of underrepresented groups in computing and improve their retention
+	  and success. Some of the projects I have led or been involved with
+	  are listed below. 
 	  </p>
-	  <h2>Current Projects</h2>
 	  <ul style="padding-left:20px">
-	    <li><a href="http://touch.cs.txstate.edu">ToUCH: Teaching Undergraduates Collaborative and
+	    <li><a href="https://touch.cs.txstate.edu">ToUCH: Teaching Undergraduates Collaborative and
 	    Heterogeneous Computing</a></li>
-	    <li><a href="http://tues.cs.txstate.edu">Integrating parallelism in the undergraduate curriculum</a></li>
+	    <li><a href="https://tues.cs.txstate.edu">Integrating parallelism in the undergraduate curriculum</a></li>
+	    <li><a href="https://zeus.tsus.edu">Zeus DataScience Pathways</a></li>
 	    <li><a href="https://journalists.org/projects/texas-state-university-2014-challenge-fund/">TexasMusicVis:
-	    Musci, Data and Storytelling</a></li>  
+	    Music, Data and Storytelling</a></li>  
+	    <li>Intersectional Data Collection for Inclusive Computing</li>
 	  </ul>
 	  
 	</div>

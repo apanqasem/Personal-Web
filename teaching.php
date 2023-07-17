@@ -12,25 +12,19 @@
       <div id="content">
 	<div id="column2">
 
-	  <h1>Spring 2020</h1>
-	  <p><a href="cs3339/">CS3339 : Computer Architecture</a><br/>
-	    Lectures: <br/>
-	    Section 251 M, W : 12:30 - 1:50<br/>
-	    Section 252 M, W : 3:30 - 4:50<br/>
-	  </p>
-
-	  <h1>Previously taught at TX State</h1>
+	  <h1>Courses taught @ TXST</h1>
 	  <ul style="padding-left: 25px">
 	    <li>CS1428: Foundations of Computer Science, FA '07-'09</li>
 	    <li>CS1428: Foundations of Computer Science (Honors), FA '10-'19</li>
-	    <li>CS3339: Computer Architecture, SP '10-'19</li>
+	    <li><a href="cs3339/">CS3339: Computer Architecture, SP '10- </a></li>
 	    <li>CS4318: Program Translators, SP '08-'17</li>
 	    <li>CS5331: Crafting Compilers, SP '08-'17</li>
 	    <li>CS4350: Unix Systems Programming, SP '08, FA '10-'12</li>
+	    <li><a href="cs7331/">CS7331: High-perfomance Computing</a>, FA'17 - </li>
 	    <li>MC4382T: Coding and Data Skills for Communicators FA '14</li>
 	  </ul>
 
-	  <h1>Previously taught at other institutions</h1>
+	  <h1>Previously taught @ other institutions</h1>
 	    <ul style="padding-left: 25px">
 	      <li>COMP512: Advanced Compiler Construction @Rice [TA, FA '03]</li>
 	      <li>COMP481: Theory of Automata and Formal Languages @Rice [TA, SP '03]</li>
